@@ -14,5 +14,5 @@ Welcome to the Craftable wiki!
 > Enchanted Experience Bottle, Enchanted Golden Apple
 * **[Blocks](https://github.com/RobiOfficial/Craftable/wiki/Recipes#blocks)** | v1.3.1
 > Ice Block
-* **[Misc Items](https://github.com/RobiOfficial/Craftable/wiki/Recipes#misc-items)** | v2.0.0
-> Totem Of Undying, Leather, Name Tag
+* **[Misc Items](https://github.com/RobiOfficial/Craftable/wiki/Recipes#misc-items)** | v2.2.2
+> Totem Of Undying, Leather, Name Tag, Trident
