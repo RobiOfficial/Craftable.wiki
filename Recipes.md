@@ -42,5 +42,5 @@
 **Totem Of Undying**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/TotemOfUndying.PNG?raw=true)
 
-**Trident**
+**Trident**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.2.2/Trident.png?raw=true)
