@@ -5,7 +5,6 @@ When clicking on the item it will send crafting info to your chat.
 
 ### Workbench
 **WORKBENCH INFO**  
-![](
 ![](https://github.com/RobiOfficial/Craftable/blob/main/GUI/Workbench%20update.png)
 
 ### Commands
