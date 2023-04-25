@@ -13,6 +13,6 @@ Welcome to the Craftable wiki!
 * **[Enchanted Items](https://github.com/RobiOfficial/Craftable/wiki/Recipes#enchanted-items)** | v1.2.0
 > Enchanted Experience Bottle, Enchanted Golden Apple
 * **[Blocks](https://github.com/RobiOfficial/Craftable/wiki/Recipes#blocks)** | v1.3.1
-> Ice Block
+> Ice Block, Obsidian
 * **[Misc Items](https://github.com/RobiOfficial/Craftable/wiki/Recipes#misc-items)** | v2.2.2
-> Totem Of Undying, Leather, Name Tag, Trident
+> Totem Of Undying, Leather, Name Tag, Trident, Saddle
