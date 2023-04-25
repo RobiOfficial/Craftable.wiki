@@ -32,7 +32,7 @@
 **Ice Block**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V1.3.1/IceBlock.PNG?raw=true)
 
-**Obsidian**
+**Obsidian**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.5.0/Obsidian.png?raw=true)  
 
 ### Misc Items
@@ -48,5 +48,5 @@
 **Trident**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.2.2/Trident.png?raw=true)
 
-**Saddle**
+**Saddle**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.5.0/Saddle.png?raw=true)
