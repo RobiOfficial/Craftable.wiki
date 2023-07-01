@@ -1,6 +1,6 @@
 Welcome to the Craftable wiki!
 
-### Recipes
+# List Of Items
 - Iron Horse Armor
 - Golden Horse Armor
 - Diamond Horse Armor
