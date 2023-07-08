@@ -34,15 +34,18 @@
 ## **Obsidian**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.5.0/Obsidian.png?raw=true)  
 
+## **Sponge**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.0.0/SpongeRecipe.PNG?raw=true)
+
 # Misc Items
 ## **Leather**  
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/Leather.PNG?raw=true)  
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/LeatherRecipe.PNG?raw=true)  
 
 ## **Name Tag**  
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/NameTag.PNG?raw=true)  
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/NameTagRecipe.PNG?raw=true)  
 
 ## **Totem Of Undying**  
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/TotemOfUndying.PNG?raw=true)
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/TotemOfUndyingRecipe.PNG?raw=true)
 
 ## **Trident**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.2.2/Trident.png?raw=true)
