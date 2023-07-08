@@ -18,3 +18,5 @@ Welcome to the Craftable wiki!
 - Name Tag
 - Trident
 - Saddle
+- Potato
+- Sponge
