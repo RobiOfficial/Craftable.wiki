@@ -20,3 +20,5 @@ Welcome to the Craftable wiki!
 - Saddle
 - Potato
 - Sponge
+- Elytra
+- Music Disc
