@@ -55,3 +55,9 @@
 
 ## **Enchanted Experience Bottle**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V1.2.0/EnchantedBottle.PNG?raw=true)  
+
+## **Elytra**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.3.5/ElytraRecipe.PNG?raw=true)
+
+## **Music Disc**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.3.5/MusicDiscRecipe.PNG?raw=true)
