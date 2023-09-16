@@ -67,4 +67,4 @@
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/BeeEgg.png?raw=true)
 
 ## **Turtle Egg**
-![https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/TurtleEgg.png?raw=true]
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/TurtleEgg.png?raw=true)
