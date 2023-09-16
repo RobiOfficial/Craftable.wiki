@@ -61,3 +61,10 @@
 
 ## **Music Disc**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.3.5/MusicDiscRecipe.PNG?raw=true)
+
+# Mob Eggs
+## **Bee Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/BeeEgg.png?raw=true)
+
+## **Turtle Egg**
+![https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/TurtleEgg.png?raw=true]
