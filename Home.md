@@ -22,3 +22,5 @@ Welcome to the Craftable wiki!
 - Sponge
 - Elytra
 - Music Disc
+- Bee Egg
+- Turtle Egg
