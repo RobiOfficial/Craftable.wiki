@@ -32,10 +32,13 @@
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V1.3.1/IceBlock.PNG?raw=true)
 
 ## **Obsidian**  
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.5.0/Obsidian.png?raw=true)  
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.7.9/Obsidian-v3.png?raw=true)  
 
 ## **Sponge**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.0.0/SpongeRecipe.PNG?raw=true)
+
+## **Gravel**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.7.9/Gravel.png?raw=true)
 
 # Misc Items
 ## **Leather**  
@@ -61,6 +64,9 @@
 
 ## **Music Disc**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.3.5/MusicDiscRecipe.PNG?raw=true)
+
+## **Flint**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.7.9/Flint.png?raw=true)
 
 # Mob Eggs
 ## **Bee Egg**
