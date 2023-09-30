@@ -24,3 +24,5 @@ Welcome to the Craftable wiki!
 - Music Disc
 - Bee Egg
 - Turtle Egg
+- Gravel
+- Flint
