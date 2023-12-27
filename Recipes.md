@@ -68,9 +68,19 @@
 ## **Flint**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.7.9/Flint.png?raw=true)
 
-# Mob Eggs
+# Animal Eggs
 ## **Bee Egg**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/BeeEgg.png?raw=true)
 
 ## **Turtle Egg**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/TurtleEgg.png?raw=true)
+
+## **Wolf Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.8.5/WolfEgg.png?raw=true)
+
+## **Cow Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.8.5/CowEgg.png?raw=true)
+
+# Mob Eggs
+## **Zombie Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.8.5/ZombieEgg.png?raw=true)
