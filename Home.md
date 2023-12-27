@@ -26,3 +26,6 @@ Welcome to the Craftable wiki!
 - Turtle Egg
 - Gravel
 - Flint
+- Cow Egg
+- Zombie Egg
+- Wolf Egg
