@@ -29,3 +29,7 @@ Welcome to the Craftable wiki!
 - Cow Egg
 - Zombie Egg
 - Wolf Egg
+- Horse Egg
+- Spider Egg
+- Creeper Egg
+- Skeleton Egg
