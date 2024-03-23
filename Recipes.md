@@ -76,11 +76,23 @@
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V3.6.0/TurtleEgg.png?raw=true)
 
 ## **Wolf Egg**
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.8.5/WolfEgg.png?raw=true)
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/WolfEgg-img-resized.png?raw=true)
 
 ## **Cow Egg**
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.8.5/CowEgg.png?raw=true)
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/CowEgg-img-resized.png?raw=true)
+
+## **Horse Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/HorseEgg.png?raw=true)
 
 # Mob Eggs
 ## **Zombie Egg**
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.8.5/ZombieEgg.png?raw=true)
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/ZombieEgg-img-resized.png?raw=true)
+
+## **Creeper Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/CreeperEgg.png?raw=true)
+
+## **Skeleton Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/SkeletonEgg.png?raw=true)
+
+## **Spider Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/SpiderEgg.png?raw=true)
