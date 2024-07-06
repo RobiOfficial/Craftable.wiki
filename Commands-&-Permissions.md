@@ -8,3 +8,4 @@
 | **/armor** | craftable.armor | Access to horse armor and chainmail armor recipes. | |
 | **/mobs** | craftable.mobs | Access to mobs recipes. | |
 | **/animals** | craftable.animals | Access to animals recipes. | |
+| **/composter** | craftable.composter | Access to composter recipes. | |
