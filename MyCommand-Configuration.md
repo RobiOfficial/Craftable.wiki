@@ -2,6 +2,8 @@ This command configuration was created by **[@Village-Loon](https://github.com/V
 
 The MyCommand plugin is a large tool for making custom commands that have a wide range of functionality. In other words, the created command allows you to view Craftable recipes visually.
 
+![](https://private-user-images.githubusercontent.com/121521642/322228391-9d25c592-4fe8-436f-9a60-bd289dac01ad.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjAyODQ5OTUsIm5iZiI6MTcyMDI4NDY5NSwicGF0aCI6Ii8xMjE1MjE2NDIvMzIyMjI4MzkxLTlkMjVjNTkyLTRmZTgtNDM2Zi05YTYwLWJkMjg5ZGFjMDFhZC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNzA2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDcwNlQxNjUxMzVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT05OTdkYjBmZDI4YmM1MzdiNTBmZmZlZjMzMjI0NDczMjkzNzM5NmI3ZDA3ZGE1YTIxOGE2ZDY0OTk2MmQxMTQyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.KJGdocM7rkdiyWadg31rzMLJ874AyJOEGE7lN3c4MYQ)
+
 For this to work you will need:  
 - **[Craftable v3.9.7](https://www.spigotmc.org/resources/craftable.107173/download?version=534905)** plugin version
 - **[MyCommand](https://www.spigotmc.org/resources/mycommand.22272/)** plugin
