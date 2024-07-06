@@ -3,8 +3,8 @@ This command configuration was created by **[@Village-Loon](https://github.com/V
 The MyCommand plugin is a large tool for making custom commands that have a wide range of functionality. In other words, the created command allows you to view Craftable recipes visually.
 
 For this to work you will need:  
-- Craftable v3.9.7 plugin version
-- MyCommand plugin
+- **[Craftable v3.9.7](https://www.spigotmc.org/resources/craftable.107173/download?version=534905)** plugin version
+- **[MyCommand](https://www.spigotmc.org/resources/mycommand.22272/)** plugin
 
 **PS!** You can also use the configuration with newer versions of Craftable, but the new recipes will not be reflected until the configuration is updated.
 
