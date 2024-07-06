@@ -51,7 +51,7 @@
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.0.0/TotemOfUndyingRecipe.PNG?raw=true)
 
 ## **Trident**  
-![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.2.2/Trident.png?raw=true)
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v4.0.0/Trident%20v4.png?raw=true)
 
 ## **Saddle**  
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/V2.5.0/Saddle.png?raw=true)
@@ -67,6 +67,9 @@
 
 ## **Flint**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.7.9/Flint.png?raw=true)
+
+## **Blaze Rod**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v4.0.0/BlazeRod%20v4.png)
 
 # Animal Eggs
 ## **Bee Egg**
@@ -84,6 +87,12 @@
 ## **Horse Egg**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/HorseEgg.png?raw=true)
 
+## **Goat Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v4.0.0/Goat%20v4.png?raw=true)
+
+## **Axolotl Egg**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v4.0.0/Axolotl%20v4.png?raw=true)
+
 # Mob Eggs
 ## **Zombie Egg**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/ZombieEgg-img-resized.png?raw=true)
@@ -96,3 +105,10 @@
 
 ## **Spider Egg**
 ![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v3.9.7/SpiderEgg.png?raw=true)
+
+# Composter
+## **Experience Bottle**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v4.0.0/ExpBottle-Compost%20v4.png?raw=true)
+
+## **Eye Of Ender**
+![](https://github.com/RobiOfficial/Craftable/blob/main/Recipes/v4.0.0/EyeOfEnder%20v4.png?raw=true)
