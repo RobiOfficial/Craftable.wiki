@@ -33,3 +33,6 @@ Welcome to the Craftable wiki!
 - Spider Egg
 - Creeper Egg
 - Skeleton Egg
+- Blaze Rod
+- Goat Egg
+- Axolotl Egg
