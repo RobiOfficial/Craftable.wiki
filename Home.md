@@ -1,38 +1,11 @@
-Welcome to the Craftable wiki!
+![](https://camo.githubusercontent.com/56be3e49f56a68ec2253dcc3ea4a972036e419b169d2dbe7126e1151bfa296f7/68747470733a2f2f692e696d6775722e636f6d2f5437675544456c2e706e67)
+# Craftable Wiki
+Craftable is a plugin that adds recipes to the server for blocks and items that do not officially have a recipe or are only available in different locations and challenges of the game. It is an easy way to obtain rare items.
 
-# List Of Items
-- Iron Horse Armor
-- Golden Horse Armor
-- Diamond Horse Armor
-- Chainmail Helmet
-- Chainmail Chestplate
-- Chainmail Leggings
-- Chainmail Boots
-- Enchanted Experience Bottle
-- Enchanted Golden Apple
-- Potato
-- Ice Block
-- Obsidian
-- Totem Of Undying
-- Leather
-- Name Tag
-- Trident
-- Saddle
-- Potato
-- Sponge
-- Elytra
-- Music Disc
-- Bee Egg
-- Turtle Egg
-- Gravel
-- Flint
-- Cow Egg
-- Zombie Egg
-- Wolf Egg
-- Horse Egg
-- Spider Egg
-- Creeper Egg
-- Skeleton Egg
-- Blaze Rod
-- Goat Egg
-- Axolotl Egg
+**Spigot page:** [https://www.spigotmc.org/resources/craftable-1-19-1-21.107173/](https://www.spigotmc.org/resources/craftable-1-19-1-21.107173/)  
+**Issue tracker:** [https://github.com/RobiOfficial/Craftable/issues](https://github.com/RobiOfficial/Craftable/issues)  
+
+## Extensions
+Some community members have created additional extensions for the plugin, which are linked below. These extensions are maintained independently and might therefore not always be up-to-date.
+* [MyCommand Extension](https://github.com/RobiOfficial/Craftable/wiki/MyCommand-Configuration)
+
