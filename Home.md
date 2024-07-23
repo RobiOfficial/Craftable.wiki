@@ -7,5 +7,5 @@ Craftable is a plugin that adds recipes to the server for blocks and items that 
 
 ## Extensions
 Some community members have created additional extensions for the plugin, which are linked below. These extensions are maintained independently and might therefore not always be up-to-date.
-* [MyCommand Extension](https://github.com/RobiOfficial/Craftable/wiki/MyCommand-Configuration)
+* [MyCommand Extension](https://github.com/RobiOfficial/Craftable/wiki/Extensions#mycommand-extension)
 
